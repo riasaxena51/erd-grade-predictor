@@ -1,0 +1,1 @@
+[["entity", "flight", "PK", "number", "origin", "destination", "departure", "fare"], ["entity", "passenger", "PK", "passport", "name"], ["relationship", "holds"], ["relationship", "has"], ["entity", "airline", "PK", "code", "rating"], ["relationship", "has"], ["entity", "ticket", "PK", "seat", "price"]]
