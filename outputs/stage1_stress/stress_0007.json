@@ -1,0 +1,1 @@
+{"objects": [{"type": "entity", "box": [80.8, 63.3, 221.1, 243.1], "conf": 0.974}, {"type": "entity", "box": [88.9, 425.4, 243.5, 705.2], "conf": 0.962}, {"type": "relationship", "box": [93.1, 325.5, 227.0, 392.9], "conf": 0.943}], "text": [["entity", "dependent", "px", "diname", "relatin"], ["entity", "doctor", "px", "ad", "mme", "plne", "specialfy"], ["relationship", "boks"]]}
