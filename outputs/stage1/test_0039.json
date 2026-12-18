@@ -1,0 +1,1 @@
+{"objects": [{"type": "weak_entity", "box": [98.9, 63.7, 203.7, 170.4], "conf": 0.979}, {"type": "entity", "box": [101.0, 372.8, 205.6, 479.3], "conf": 0.975}, {"type": "ident_relationship", "box": [62.9, 237.2, 242.5, 306.8], "conf": 0.951}], "text": [["weak_entity", "branch", "PK", "bid", "city"], ["entity", "library", "PK", "lid", "city"], ["ident_relationship", "belongs"]]}

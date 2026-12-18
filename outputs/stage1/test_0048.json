@@ -1,0 +1,1 @@
+{"objects": [{"type": "entity", "box": [63.9, 65.4, 204.5, 187.2], "conf": 0.982}, {"type": "weak_entity", "box": [392.6, 64.1, 546.8, 186.4], "conf": 0.98}, {"type": "ident_relationship", "box": [199.1, 93.2, 403.8, 157.8], "conf": 0.97}], "text": [["entity", "employee", "PK", "ssn", "phone"], ["weak_entity", "loan", "PK", "number", "due"], ["ident_relationship", "borrows"]]}
