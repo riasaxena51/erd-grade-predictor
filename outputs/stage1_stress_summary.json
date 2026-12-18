@@ -1,0 +1,22 @@
+{
+  "images": 60,
+  "mean_per_image": {
+    "od_p": 0.9919,
+    "od_r": 0.9958,
+    "od_f1": 0.9937,
+    "ocr_p": 0.5862,
+    "ocr_r": 0.5861,
+    "ocr_f1": 0.586,
+    "overall_f1": 0.6911
+  },
+  "pooled": {
+    "od_p": 0.9929,
+    "od_r": 0.9976,
+    "od_f1": 0.9953,
+    "ocr_p": 0.6025,
+    "ocr_r": 0.6005,
+    "ocr_f1": 0.6015,
+    "overall_f1": 0.7498
+  },
+  "perfect_images": 1
+}

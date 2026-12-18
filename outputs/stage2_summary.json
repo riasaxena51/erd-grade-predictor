@@ -1,0 +1,108 @@
+{
+  "tool": {
+    "inputs": "tool output (detector + OCR)",
+    "k_chosen_by_leave_one_out": 1,
+    "cv_mae_on_graded": {
+      "knn": 1.165,
+      "regression": 0.662
+    },
+    "method_used_for_alerts": "regression",
+    "mae_knn": 1.023,
+    "mae_regression": 0.416,
+    "mae_baseline_mean_grade": 2.278,
+    "within_1_point": 0.924,
+    "correlation": 0.976,
+    "planted_slips": 16,
+    "slips_flagged": 16,
+    "clean_flagged": 2,
+    "clean_total": 184,
+    "threshold_points": 2.5,
+    "biggest_weights": [
+      [
+        "R:holds",
+        1.87
+      ],
+      [
+        "R:books",
+        1.76
+      ],
+      [
+        "R:operates",
+        1.52
+      ],
+      [
+        "A:passenger.passport",
+        1.04
+      ],
+      [
+        "E:passenger",
+        1.04
+      ],
+      [
+        "E:flight",
+        1.03
+      ],
+      [
+        "I:holds",
+        0.83
+      ],
+      [
+        "E:ticket",
+        0.8
+      ]
+    ]
+  },
+  "perfect_extraction": {
+    "inputs": "perfect extraction (upper bound)",
+    "k_chosen_by_leave_one_out": 1,
+    "cv_mae_on_graded": {
+      "knn": 1.032,
+      "regression": 0.464
+    },
+    "method_used_for_alerts": "regression",
+    "mae_knn": 0.901,
+    "mae_regression": 0.312,
+    "mae_baseline_mean_grade": 2.278,
+    "within_1_point": 0.984,
+    "correlation": 0.99,
+    "planted_slips": 16,
+    "slips_flagged": 16,
+    "clean_flagged": 0,
+    "clean_total": 184,
+    "threshold_points": 2.5,
+    "biggest_weights": [
+      [
+        "R:holds",
+        1.76
+      ],
+      [
+        "R:books",
+        1.61
+      ],
+      [
+        "R:operates",
+        1.46
+      ],
+      [
+        "A:flight.number",
+        1.31
+      ],
+      [
+        "E:flight",
+        1.31
+      ],
+      [
+        "I:holds",
+        1.07
+      ],
+      [
+        "E:passenger",
+        1.05
+      ],
+      [
+        "A:passenger.passport",
+        1.05
+      ]
+    ]
+  }
+}
