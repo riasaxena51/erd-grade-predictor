@@ -1,0 +1,1 @@
+[["weak_entity", "ticket", "PK", "seat", "price", "status"], ["entity", "fiqht", "PK", "number", "origin", "destination", "departure"], ["entity", "passenger", "PK", "passport", "name", "email"], ["entity", "airline", "PK", "code", "rating"], ["relationship", "books"], ["relationship", "operates"], ["rel_attr", "date"], ["ident_relationship", "holds"]]
